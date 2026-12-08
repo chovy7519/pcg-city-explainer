@@ -41,7 +41,7 @@ studio/index.html
 
 ---
 
-## 🗂 内置 5 大 3D 标杆科普演示（+ 29 卡全谱系图谱）
+## 🗂 内置 11 大 3D 标杆科普演示（+ 29 卡全谱系图谱）
 
 | # | 演示卡片 | 源码 | 3D 爆炸拆解与招牌交互 |
 | :-: | :--- | :--- | :--- |
@@ -50,6 +50,12 @@ studio/index.html
 | **03** | **OBB 最小包围盒激光切割** | [demo-obb-split.js](./studio/demos/demo-obb-split.js) | 3 层地皮拆解（临街路缘 → 彩色地块 → 曼哈顿高层）；全息激光切刀、顶点磁吸防碎条冲击波、平方衰减概率曲线 |
 | **04** | **CGA 文法摩天大楼逐级派生** | [demo-cga-building.js](./studio/demos/demo-cga-building.js) | 5 层体量分离 + **四面玻璃幕墙向外法向剥离**；全息扫描构建光环、实时高亮 CGA 代码规则栈、多款屋顶文法切换 |
 | **05** | **Space Syntax 空间句法商业热力** | [demo-space-syntax.js](./studio/demos/demo-space-syntax.js) | 4 层城市分析透视（底盘 → 建筑肌理 → 对偶路网 → 3D 活力光墙与金色车流）；**左键点击任意红街实时封路重算全城热力** |
+| **06** | **代价场各向异性最短路径 (A\*)** | [demo-cost-path.js](./studio/demos/demo-cost-path.js) | 山地坡度/水系代价场 3D 寻路 + 沿轨迹自动雕刻路基、高架桥与山体隧道；点击地面实时切换起点/终点重算最优路线 |
+| **07** | **扩展 L-System 道路生长** | [demo-lsystem.js](./studio/demos/demo-lsystem.js) | 4 层拆解（水域地形 → 人口热力目标 → 递归主次路网与跨河桥 → 沿街建筑群）；点击地形投放人口热点吸引海龟路网转向 |
+| **08** | **Straight Skeleton 直骨架细分** | [demo-straight-skeleton.js](./studio/demos/demo-straight-skeleton.js) | 4 层建筑屋面拆解（基座 → 建筑体量 → 3D 等速内缩四坡屋顶 → 发光屋脊直骨架）；点击画布循环切换 L/T/U/六边形复杂轮廓 |
+| **09** | **Domain Warping 域扭曲 + 坡度导数** | [demo-domain-warp.js](./studio/demos/demo-domain-warp.js) | 4 层地质拆解（实时扭曲山地 → 解析导数 `|∇h|` 绿可建/红禁建分类层 → 河谷聚落 → 坡度探针）；点击地形部署实时坡度探针 |
+| **10** | **GaussianCity：3DGS 神经城市提速 60×** | [demo-gaussiancity.js](./studio/demos/demo-gaussiancity.js) | 3 层升维架构（2D BEV 语义图 → 序列化 BEV-Point 特征点云 → 1,200+ 各向异性 3D 高斯椭球）；右上角实时对比 NeRF 0.18 vs 3DGS 10.72 FPS |
+| **11** | **Quadtree 四叉树空间索引 vs 暴力搜索** | [demo-quadtree.js](./studio/demos/demo-quadtree.js) | 4 层空间加速拆解（底盘 → 320 栋非均匀城市建筑 → 3D 嵌套四叉树网格 → 红色范围检索探照灯与金色命中激光）；点击任意街区实时实测剪枝倍率 |
 
 ---
 
@@ -74,7 +80,7 @@ pcg-city-explainer/
     │   ├── mp4-muxer.js         # 纯 JS 标准 FastStart ISO-BMFF H.264 MP4 封装器
     │   ├── recorder.js          # 1080P 原生 60fps 固定步长录制 + 蓝图激光扫屏
     │   └── registry.js          # 卡片注册表与 29 卡全谱系图谱
-    ├── demos/                   # 5 个标杆 3D 科普卡片
+    ├── demos/                   # 11 个已上线 3D 科普卡片
     └── vendor/three.bundle.js   # 本地离线 Three.js 运行时
 ```
 
